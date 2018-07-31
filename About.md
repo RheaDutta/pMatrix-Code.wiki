@@ -28,10 +28,10 @@ To change the input, please do the following -
 1. Open the run_exp.py file on a text editor.
 
 2. Right under the documentation of the file, a few modules have been imported. 
-        -> Choose one of generate_matrix and pMatrix_main_mp.
-        -> They have the same output.
-        -> generate_matrix runs sequentially.
-        -> pMatrix_main_mp uses multiprocessing.
+* Choose one of generate_matrix and pMatrix_main_mp.
+* They have the same output.
+* generate_matrix runs sequentially.
+* pMatrix_main_mp uses multiprocessing.
 
 3. Edit run_experiments() to choose which experiment to run.
     
